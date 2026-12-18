@@ -697,9 +697,14 @@
 
     function resizeCanvas() {
       const rect = kgCanvas.getBoundingClientRect();
-      const dpr = window.devicePixelRatio || 1;
-      kgCanvas.width = rect.width * dpr;
-      kgCanvas.height = rect.height * dpr;
+      if (!rect.width || !rect.height) return;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const targetW = Math.round(rect.width * dpr);
+      const targetH = Math.round(rect.height * dpr);
+      if (kgCanvas.width !== targetW || kgCanvas.height !== targetH) {
+        kgCanvas.width = targetW;
+        kgCanvas.height = targetH;
+      }
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     }
 
@@ -721,7 +726,10 @@
       return null;
     }
 
+    let lastTouchTime = 0;
+
     kgCanvas.addEventListener('mousedown', (e) => {
+      if (Date.now() - lastTouchTime < 600) return;
       const rect = kgCanvas.getBoundingClientRect();
       const w = screenToWorld(e.clientX - rect.left, e.clientY - rect.top);
       const hit = findNodeAt(w.x, w.y);
@@ -736,6 +744,7 @@
     });
 
     window.addEventListener('mousemove', (e) => {
+      if (Date.now() - lastTouchTime < 600) return;
       const rect = kgCanvas.getBoundingClientRect();
       if (draggingNode) {
         if (Math.hypot(e.clientX - dragStart.x, e.clientY - dragStart.y) > 3) movedDuringDrag = true;
@@ -760,6 +769,7 @@
     });
 
     window.addEventListener('mouseup', () => {
+      if (Date.now() - lastTouchTime < 600) return;
       if (draggingNode && !movedDuringDrag) {
         selectNode(draggingNode.id);
       }
@@ -781,8 +791,10 @@
     let touchStartPos = null;
 
     kgCanvas.addEventListener('touchstart', (e) => {
+      lastTouchTime = Date.now();
       const rect = kgCanvas.getBoundingClientRect();
       if (e.touches.length === 2) {
+        e.preventDefault();
         touchMode = 'pinch';
         draggingNode = null;
         const t0 = e.touches[0];
@@ -797,13 +809,14 @@
         const w = screenToWorld(t.clientX - rect.left, t.clientY - rect.top);
         const hit = findNodeAt(w.x, w.y);
         if (hit) {
+          e.preventDefault();
           draggingNode = hit;
           touchMode = 'node';
         } else {
           touchMode = null;
         }
       }
-    }, { passive: true });
+    }, { passive: false });
 
     kgCanvas.addEventListener('touchmove', (e) => {
       const rect = kgCanvas.getBoundingClientRect();
@@ -855,7 +868,8 @@
       }
     }, { passive: false });
 
-    kgCanvas.addEventListener('touchend', () => {
+    function endTouch() {
+      lastTouchTime = Date.now();
       if (touchMode === 'node' && draggingNode && !movedDuringDrag) {
         selectNode(draggingNode.id);
       }
@@ -864,7 +878,10 @@
       touchStartPos = null;
       lastTouchDist = 0;
       lastTouchMid = null;
-    });
+    }
+
+    kgCanvas.addEventListener('touchend', endTouch);
+    kgCanvas.addEventListener('touchcancel', endTouch);
 
     function stepPhysics() {
       const nodes = Array.from(nodeMap.values());

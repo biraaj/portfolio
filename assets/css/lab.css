@@ -1003,11 +1003,15 @@ button {
 
 #kg-canvas {
   width: 100%;
-  flex: 1;
-  min-height: 0;
+  height: calc(100% - 46px);
+  flex: 1 1 auto;
+  min-height: 340px;
   display: block;
   cursor: grab;
   touch-action: pan-y;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
 }
 
 #kg-canvas.dragging {
@@ -1165,7 +1169,7 @@ button {
 .lab-chat-fab {
   position: fixed;
   right: 24px;
-  bottom: 24px;
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
   z-index: 90;
   display: inline-flex;
   align-items: center;
@@ -1188,12 +1192,13 @@ button {
 .lab-chat-panel {
   position: fixed;
   right: 24px;
-  bottom: 78px;
+  bottom: calc(74px + env(safe-area-inset-bottom, 0px));
   z-index: 95;
   width: 360px;
   max-width: calc(100vw - 32px);
   height: 460px;
   max-height: calc(100vh - 110px);
+  max-height: calc(100dvh - 110px);
   display: none;
   flex-direction: column;
   background: var(--bg-surface-elevated);
