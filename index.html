@@ -1,404 +1,701 @@
-<!DOCTYPE HTML>
-<!--
-	Verti by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Homepage</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-	</head>
-	<body class="is-preload homepage">
-		<div id="page-wrapper">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biraaj Rout — Ph.D. ML Researcher | Graph Generation &amp; Medical AI</title>
+  <meta name="description" content="Biraaj Rout — Ph.D. Candidate in Computer Science at UT Arlington researching Graph Foundational Models, Latent Graph Generation, Medical AI, LLMs, and Agents." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/lab.css" />
+</head>
+<body>
 
-			<!-- Header -->
-				<div id="header-wrapper">
-					<header id="header" class="container">
+  <!-- Sticky Navigation -->
+  <nav class="lab-nav" aria-label="Primary Navigation">
+    <a href="index.html" class="nav-brand">
+      <span class="nav-dot" aria-hidden="true"></span>
+      <span>biraaj.rout</span>
+    </a>
 
-						<!-- Logo -->
-							<div>
-								<h1 class="current"><a class="bg-info rounded" href="index.html">Biraaj Rout</a></h1>
-								<span></span>
-							</div>
+    <ul class="nav-links">
+      <li><a href="#research">Research</a></li>
+      <li><a href="#news">News</a></li>
+      <li><a href="#knowledge-graph">Graph</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="resume.html">Resume</a></li>
+    </ul>
 
-						<!-- Nav -->
-							<nav id="nav">
-								<ul>
-									<li class="current"><a href="index.html">Home</a></li>
-									<li><a href="#education">Education</a></li>
-									<li><a href="#publication">Publication</a></li>
-									<li><a href="#certification">Certfications</a></li>
-									<li><a href="#workexperience">Work Experience</a></li>
-									<li><a href="#skills">Skills</a></li>
-									<li><a href="Blogs">Blogs</a></li>
-									<li><a href="https://biraaj.github.io/portfolio/uploads/Resume_fall_2022_biraaj_rout.pdf">Resume</a></li>
-								</ul>
-							</nav>
+    <div class="nav-actions">
+      <button id="cmd-open-btn" class="cmd-trigger" type="button" aria-label="Open Command Palette">
+        <span>Quick Jump</span>
+        <span class="kbd">Ctrl K</span>
+      </button>
+    </div>
+  </nav>
 
-					</header>
-				</div>
+  <main class="lab-shell">
+    <div class="bento-grid">
 
-			<!-- Banner -->
-				<div id="banner-wrapper">
-					<div id="banner" class="box container">
-						<div class="row">
-							<div class="col-7 col-12-medium">
-								<h2>Hi, This is Biraaj.</h2>
-								<p style="font-size:180%;">MSCS student at University of Texas at Arlington. My Interests are working in Intelligent Health Systems and Machine Learning.</p>
-								</br>
-								<div><a href="https://biraaj.github.io/portfolio/uploads/Resume_fall_2022_biraaj_rout.pdf"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-down-square" viewBox="0 0 16 16">
-									<path fill-rule="evenodd" d="M15 2a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V2zM0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V2zm8.5 2.5a.5.5 0 0 0-1 0v5.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V4.5z"/>
-								  </svg>&nbsp;Resume</a></div>
-							</div>
-							<div class="col-5 col-12-medium">
-								<ul>
-									<li><div><img src="images/biraajpic1.jpg" class="rounded float-sm-right"></div></li>
-								</ul>
-							</div>
-						</div>
-					</div>
-				</div>
+      <!-- HERO BENTO CARD -->
+      <section class="bento-card hero-card span-8" id="top">
+        <div>
+          <div class="status-pill">
+            <span class="nav-dot" aria-hidden="true"></span>
+            <span>Ph.D. Researcher @ UT Arlington · Arlington, TX</span>
+          </div>
 
-			<!-- Features wrapper 1-->
-				<div id="features-wrapper">
-					<div class="container">
-						<div class="row">
-							<div class="col-4 col-12-medium">
-								<!-- Box -->
-								<section class="box feature" id="education">
-									<a href="#" class="image featured"><img src="images/education.jpg" alt="" /></a>
-									<div class="inner">
-										<header>
-											<h2>Education</h2>
-										</header>
-										<header>
-											<h6>PHD in Computer Science, August 2024 – Present</h6>
-											<p>The University of Texas at Arlington</p>
-										</header>
-										<header>
-											<h6>Masters in Computer Science, August 2022 – May 2024</h6>
-											<p>The University of Texas at Arlington</p>
-										</header>
-										<header>
-											<h6>Bachelor of Engineering in Computer Science and Engineering, July 2014 - July 2018</h6>
-											<p>Dr Ambedkar Institute Of Technology(AIT) affiliated to Visvesvaraya Technological University</p>
-										</header>
+          <div class="hero-top">
+            <div>
+              <h1 class="hero-title">Biraaj Rout</h1>
+              <p class="hero-subtitle">
+                Machine learning researcher working on <strong>Graph Generation</strong>, <strong>Medical AI</strong>, <strong>LLMs</strong>, and <strong>AI Agents</strong>.
+              </p>
+              <p class="hero-advisors">
+                Ph.D. in Computer Science (Aug 2024 – Present) · Advised by <strong>Dr. Ashraf Aboulnaga</strong> &amp; Co-Advised by <strong>Dr. Harry Shomer</strong>
+              </p>
+            </div>
+            <img src="images/profile.jpeg" alt="Portrait of Biraaj Rout" class="hero-avatar" />
+          </div>
+        </div>
 
-									</div>
-								</section>
-							</div>
-							<div class="col-4 col-12-medium">
-								<!-- Box -->
-								<section class="box feature" id="workexperience">
-									<a href="#" class="image featured"><img src="images/professional.jpg" alt="" /></a>
-									<div class="inner">
-										<header>
-											<h2>Professional Work Experience</h2>
-										</header>
-										<header>
-											<h6>Muvi Entertainment Pvt. Ltd., Bhubaneswar - Software Engineer</h6>
-											<h7>May 2020 - July 2022</h7>
-										</header>
-										<header>
-											<h6>Deepcompute software Pvt ltd, Bangalore - Associate Software Engineer</h6>
-											<h7>August 2018 - August 2019</h7>
-										</header>
-										<header>
-											<h6>Libre Wireless Technologies India Pvt Ltd, Bangalore - Software Engineering Intern</h6>
-											<h7>January 2018 - May 2018</h7>
-										</header>
-									</div>
-								</section>
-							</div>
-							<div class="col-4 col-12-medium">
-								<!-- Box -->
-								<section class="box feature" id="certification">
-									<a href="#" class="image featured"><img src="images/certifications.jpg" alt="" /></a>
-									<div class="inner">
-										<header>
-											<h2>Certifications and Workshops</h2>
-										</header>
-										<header>
-											<h6>DAT210x: Programming with Python for Data Science</h6>
-											<h7>Issued by edX and Microsoft in August 2016</h7>
-										</header>
-										<header>
-											<h6>Machine learning and data analytics: A New Frontier</h6>
-											<h7>Issued by AIT in January 2018</h7>
-										</header>
-										<header>
-											<h6>Artificial Intelligence Foundations: Machine Learning</h6>
-											<h7>Issued by LinkedIn in November 2021</h7>
-										</header>
-										<header>
-											<h6>The Data Science of Healthcare, Medicine, and Public Health, with Barton Poulson</h6>
-											<h7>Issued by LinkedIn in November 2021</h7>
-										</header>
-									</div>
-								</section>
-							</div>
-						</div>
-					</div>
-				</div>
+        <div class="hero-actions">
+          <a href="resume.html" class="btn btn-primary">View Resume / CV</a>
+          <button type="button" class="btn btn-ghost" data-copy-email>Copy Email</button>
+          <a href="https://github.com/biraaj" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub</a>
+          <a href="https://www.linkedin.com/in/biraaj/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn</a>
+          <a href="https://scholar.google.com/citations?hl=en&user=unGpG4IAAAAJ&view_op=list_works" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Google Scholar</a>
+        </div>
+      </section>
 
-				<!-- Features wrapper 2-->
-				<div id="features-wrapper">
-					<div class="container">
-						<div class="row">
-							<div class="col-4 col-12-medium">
-								<!-- Box -->
-								<section class="box feature" id="publication">
-									<a href="#" class="image featured"><img src="images/research.jpg" alt="" /></a>
-									<div class="inner">
-										<header>
-											<h2>Publication</h2>
-										</header>
-										<header>
-											<h6>COVID-19 Vaccination Twitter Data Analysis for India.</h6>
-											<h7>(International Journal of Research in Engineering and Science 
-												(IJRES), Vol 09, Issue 11, ISSN - 2320-9364, Page no 62-69.)</h7>
-										</header>
-									</div>
-								</section>
-							</div>
-							<div class="col-4 col-12-medium">
-								<!-- Box -->
-								<section class="box feature" id="projects">
-									<a href="#" class="image featured"><img src="images/projects.jpg" alt="" /></a>
-									<div class="inner">
-										<header>
-											<h2>Academic Projects</h2>
-										</header>
-										<header>
-											<h6>Handwriting Recognition Using Convolutional Neural Network.</h6>
-											<h7>January 2027 - January 2018</h7>
-										</header>
-										<header>
-											<h6>Earthquake Detection and Analysis</h6>
-											<h7>August 2016 - January 2017</h7>
-										</header>
-										<header>
-											<h6>Teacher's Vault</h6>
-											<h7>August 2017 - June 2018</h7>
-										</header>
-									</div>
-								</section>
-							</div>
-							<div class="col-4 col-12-medium">
-								<!-- Box -->
-								<section class="box feature" id="awards">
-									<a href="#" class="image featured"><img src="images/award.jpg" alt="" /></a>
-									<div class="inner">
-										<header>
-											<h2>Awards</h2>
-										</header>
-										<header>
-											<h6>C-Debugging (ELECTROTECH-2K16, DR AIT)</h6>
-											<h7>Issued by AIT in October 2016</h7>
-										</header>
-										<header>
-											<h6>Muvi Power Performer</h6>
-											<h7>(August 2021 & June 2022)</h7>
-										</header>
-									</div>
-								</section>
-							</div>
-						</div>
-					</div>
-				</div>
+      <!-- CURRENT RESEARCH BENTO CARD -->
+      <section class="bento-card focus-card span-4" id="research">
+        <div>
+          <div class="card-kicker">// Current Research</div>
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <div class="focus-item">
+              <h3>Graph Foundational Models</h3>
+              <p>Building scalable graph foundational models for molecular and synthetic graph generation.</p>
+            </div>
+            <div class="focus-item">
+              <h3>Latent Graph Generation</h3>
+              <p>Importance-weighted latent encodings and pre-conversion noise perturbation to preserve discrete graph structure at scale.</p>
+            </div>
+          </div>
+        </div>
+        <div class="mono" style="font-size: 0.75rem; color: var(--text-muted);">
+          UTA · Aug 2024 – Present
+        </div>
+      </section>
 
-			<!-- Main -->
-				<div id="main-wrapper">
-					<div class="container">
-						<div class="row gtr-200">
-							<div class="col-8 col-12-medium imp-medium">
+      <!-- HIGHLIGHT METRIC CARDS -->
+      <section class="bento-card span-4">
+        <div class="card-kicker">// Academic Standing</div>
+        <div class="stat-number">3.86 / 4.0</div>
+        <div class="stat-label">Ph.D. &amp; M.S. in Computer Science at UT Arlington</div>
+        <div class="stat-meta">Graph Foundational Models · Graph Generation · Medical AI · LLMs &amp; Agentic AI</div>
+      </section>
 
-								<!-- Content -->
-									<div id="content">
-										<section class="last" id="skills">
-											<h2>Skills</h2>
-											<h4>Programming Languages</h4>
-											<p>Python,C, C++, HTML, SQL, CSS, Java, Shell Script, Javascript</p>
-											<h4>Databases</h4>
-											<p> MySQL, MongoDB</p>
-											<h4>Frameworks</h4>
-											<p>Vue.js, Angular, Numpy, Tensor Flow, Panda, Flask, Keras, PHP, GraphQL, WebRTC, Matplotlib, Django, 
-												Angular 8, Bootstrap</p>
-											<h4>Tools</h4>
-											<p>AWS EC2, AWS Lambda, Apache Airflow, Shaka Packager, Visual Studio, Git, Heroku, MS Office</p>
-											<h4>OS</h4>
-											<p> Windows, Unix</p>
-										</section>
-									</div>
-									</br></br>
-									<div id="content">
-										<section class="last" id="volunteering">
-											<h2>Volunteering Experience</h2>
-											<h4>Member, Bharat Gyan Vigyan Samiti (BGVS)</h4>
-											<p>June 2017 - January 2020</p>
-											<h4>Scout, Bharat Scout, and Guide</h4>
-											<p>January 2006 - August 2009</p>
-											<h4>Member, Muvi Foundation </h4>
-											<p>May 2020 - July 2022</p>
-										</section>
-									</div>
-							</div>
-						</div>
-					</div>
-				</div>
+      <section class="bento-card span-4">
+        <div class="card-kicker">// Reviewing</div>
+        <div class="stat-number">NeurIPS ’26</div>
+        <div class="stat-label">Conference Reviewer</div>
+        <div class="stat-meta">Peer Review · Machine Learning</div>
+      </section>
 
-				<!-- Features wrapper 1-->
-				<div id="features-wrapper">
-					<div class="container">
-						<div class="row">
-							<div class="col-4 col-12-medium">
-								<!-- Box -->
-								<section class="box feature" id="Blogs">
-									<a href="#" class="image featured"><img src="images/education.jpg" alt="" /></a>
-									<div class="inner">
-										<header>
-											<h2>Blog 1</h2>
-										</header>
-										<header>
-											<h6>Titanic - Machine Learning from Disaster</h6>
-											<p>This is a challenge in kaggle to predict passenger survival rate using the given dataset.</p>
-											<a href="https://biraaj.github.io/portfolio/titanic_prediction.html">Post</a>
-										</header>
-										<header>
-											<a href="https://github.com/biraaj/Titanic_Survival_Prediction#readme">Link to Description and Steps.</a>
-										</header>
-										<header>
-											<a href="https://github.com/biraaj/Titanic_Survival_Prediction/blob/main/titanic_predictions.ipynb">Link to Jupyter Notebook.</a>
-										</header>
-										<header>
-											<a href="https://github.com/biraaj/Titanic_Survival_Prediction#my-contributions">Link to My Contributions.</a>	
-										</header>
-									</div>
-								</section>
-							</div>
-							<div class="col-4 col-12-medium">
-								<!-- Box -->
-								<section class="box feature" id="Blogs">
-									<a href="#" class="image featured"><img src="images/education.jpg" alt="" /></a>
-									<div class="inner">
-										<header>
-											<h2>Blog 2</h2>
-										</header>
-										<header>
-											<h6>Caltech101 | Airplanes, Motorbikes & Schooners</h6>
-											<p>This is a challenge to classify images of airplanes, motorbikes and schooners</p>
-											<a href="https://biraaj.github.io/portfolio/caltech101.html">Post</a>
-										</header>
-										<header>
-											<a href="https://github.com/biraaj/Caltech101-Airplanes-Motorbikes-Schooners/blob/main/caltech101.ipynb">Link to Jupyter Notebook.</a>
-										</header>
-										<header>
-											<a href="https://www.kaggle.com/code/biraaj027/caltech101-airplane-schooner">Link to Jupyter Notebook in Kaggle.</a>
-										</header>
-									</div>
-								</section>
-							</div>
+      <section class="bento-card span-4">
+        <div class="card-kicker">// Teaching Assistant</div>
+        <div class="stat-number">UT Arlington</div>
+        <div class="stat-label">Graduate Teaching Assistant</div>
+        <div class="stat-meta">Linear Algebra (F26) · Networks (S26) · Bioinformatics (24–25)</div>
+      </section>
 
-							<div class="col-4 col-12-medium">
-								<!-- Box -->
-								<section class="box feature" id="Blogs">
-									<a href="#" class="image featured"><img src="images/education.jpg" alt="" /></a>
-									<div class="inner">
-										<header>
-											<h2>Blog 3</h2>
-										</header>
-										<header>
-											<h6>Ford Sentence Classifiaction Dataset</h6>
-											<p>This is a challenge to classify Text classes in ford dataset</p>
-											<a href="https://medium.com/@biraaj.ca/naive-bayes-text-classifier-a691a852f571">Post</a>
-										</header>
-										<header>
-											<a href="https://github.com/biraaj/Naive_Bayes_Text_Classifier/blob/main/data_mining_naive_bayes_assignment.ipynb">Link to Jupyter Notebook.</a>
-										</header>
-										<header>
-											<a href="https://github.com/biraaj/Naive_Bayes_Text_Classifier">Link to Github Page.</a>
-										</header>
-									</div>
-								</section>
-							</div>
-							<div class="col-4 col-12-medium">
-								<!-- Box -->
-								<section class="box feature" id="Blogs">
-									<a href="#" class="image featured"><img src="images/education.jpg" alt="" /></a>
-									<div class="inner">
-										<header>
-											<h2>Blog 4</h2>
-										</header>
-										<header>
-											<h6>Wild Animals Image Classification Kaggle Challenge</h6>
-											<p>This is a challenge to classify animal images.</p>
-											<a href="https://medium.com/@biraaj.ca/wild-animals-image-classification-using-machine-learning-multiclass-f9307368bdf6">Post</a>
-										</header>
-										<header>
-											<a href="https://www.kaggle.com/code/biraaj027/wild-animal-image-classification/edit">Link to Jupyter Notebook.</a>
-										</header>
-										<header>
-											<a href="https://github.com/biraaj/kaggle_wild_animal_image_classification">Link to Github Page.</a>
-										</header>
-									</div>
-								</section>
-							</div>
-						</div>
-					</div>
-				</div>
+      <!-- NEWS BENTO CARD -->
+      <section class="bento-card span-12" id="news">
+        <div class="section-head" style="margin-bottom: 12px;">
+          <div>
+            <div class="card-kicker">// Updates</div>
+            <h2 class="section-title">News</h2>
+          </div>
+        </div>
 
-			<!-- Footer -->
-				<div id="footer-wrapper">
-					<footer id="footer" class="container">
-						<div class="row">
-							<div class="col-3 col-6-medium col-12-small">
-								<section class="widget contact last" id="contact">
-									<h3>Contact</h3>
-									<ul>
-										<li><a href="https://www.instagram.com/biraaj_rt/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-										<li><a href="https://www.linkedin.com/in/biraaj/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-										<li><a href="https://github.com/biraaj" class="icon brands fa-github"><span class="label">Github</span></a></li>
-									</ul>
-									<p>Email: bxr1886@mavs.uta.edu<br/>
-									Address: UTA<br/>
-									Phone: +1 (682)372-6989</p>
-								</section>
-							</div>
-							<div class="col-3 col-6-medium col-12-small">
-							</div>
-							<div class="col-3 col-6-medium col-12-small">
-							</div>
-							<div class="col-3 col-6-medium col-12-small">
-							</div>
-						</div>
-						<div class="row">
-							<div class="col-12">
-								<div id="copyright">
-									<ul class="menu">
-										<li>&copy; Biraaj. All rights reserved</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-									</ul>
-								</div>
-							</div>
-						</div>
-					</footer>
-				</div>
+        <div class="news-list">
+          <div class="news-row">
+            <div class="news-left">
+              <span class="news-date">12/17/2026</span>
+              <p class="news-text">
+                <strong>ICLR 2027 Paper Accepted!</strong> Our first-author paper <em>"Not All Latents Are Equal: Importance-weighted Latent Graph Generation"</em> was accepted to ICLR 2027.
+              </p>
+            </div>
+            <a href="https://arxiv.org/pdf/2611.08788" target="_blank" rel="noopener noreferrer" class="mini-btn">Paper ↗</a>
+          </div>
+        </div>
+      </section>
 
-			</div>
+      <!-- INTERACTIVE RESEARCH KNOWLEDGE GRAPH -->
+      <section class="bento-card span-12" id="knowledge-graph">
+        <div class="section-head">
+          <div>
+            <div class="card-kicker">// Interactive Graph Space · Zoom Out for Full History</div>
+            <h2 class="section-title">Explore My Latent Space</h2>
+          </div>
 
-		<!-- Scripts -->
+          <div class="kg-year-bar" role="group" aria-label="Filter knowledge graph by year">
+            <button class="kg-play-btn" type="button" id="kg-play-btn">▶ Play Timeline</button>
+            <button class="pill-btn active" type="button" data-kg-year="all">All</button>
+            <button class="pill-btn" type="button" data-kg-year="2018">2018</button>
+            <button class="pill-btn" type="button" data-kg-year="2020">2020</button>
+            <button class="pill-btn" type="button" data-kg-year="2022">2022</button>
+            <button class="pill-btn" type="button" data-kg-year="2023">2023</button>
+            <button class="pill-btn" type="button" data-kg-year="2024">2024</button>
+            <button class="pill-btn" type="button" data-kg-year="2025">2025</button>
+            <button class="pill-btn" type="button" data-kg-year="2026">2026</button>
+            <button class="pill-btn" type="button" data-kg-year="2027">2027</button>
+          </div>
+        </div>
 
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.dropotron.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-			<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-			<script src="https://cdn.jsdelivr.net/npm/popper.js@1.14.7/dist/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
-			<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
-	</body>
+        <div class="kg-workspace">
+          <div class="kg-canvas-wrap">
+            <canvas id="kg-canvas" aria-label="Interactive Research Knowledge Graph"></canvas>
+
+            <div class="kg-canvas-footer">
+              <div class="kg-legend">
+                <span class="kg-legend-item" data-kg-legend="expertise">
+                  <span class="kg-dot" style="background: #818cf8; box-shadow: 0 0 8px #818cf8;"></span>
+                  Expertise
+                </span>
+                <span class="kg-legend-item" data-kg-legend="pub">
+                  <span class="kg-dot" style="background: #38bdf8; box-shadow: 0 0 8px #38bdf8;"></span>
+                  Publication
+                </span>
+                <span class="kg-legend-item" data-kg-legend="career">
+                  <span class="kg-dot" style="background: #f59e0b; box-shadow: 0 0 8px #f59e0b;"></span>
+                  Role / Degree
+                </span>
+                <span class="kg-legend-item" data-kg-legend="active-year">
+                  <span class="kg-dot" style="background: #10b981; box-shadow: 0 0 8px #10b981;"></span>
+                  Active Year
+                </span>
+              </div>
+
+              <div class="kg-zoom-controls">
+                <button type="button" class="mini-btn" id="kg-zoom-in" aria-label="Zoom in">+</button>
+                <button type="button" class="mini-btn" id="kg-zoom-out" aria-label="Zoom out">−</button>
+                <button type="button" class="mini-btn" id="kg-reset">Reset</button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="kg-inspector" id="kg-inspector">
+            <div>
+              <span class="kg-node-badge pub" id="kg-badge">PUBLICATION · 2027</span>
+              <h3 class="kg-inspector-title" id="kg-title">Not All Latents Are Equal</h3>
+              <div class="kg-inspector-meta" id="kg-meta">ICLR 2027 · First Author</div>
+              <p class="kg-inspector-desc" id="kg-desc">
+                Click or drag any node in the graph to explore how research themes and publications connect across years.
+              </p>
+            </div>
+
+            <div>
+              <div class="kg-neighbors-label">1-Hop Connected Nodes</div>
+              <div class="kg-neighbor-list" id="kg-neighbors"></div>
+              <div class="pub-actions" id="kg-actions" style="margin-top: 12px;"></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- PUBLICATIONS BENTO -->
+      <section class="bento-card span-12" id="publications">
+        <div class="section-head">
+          <div>
+            <div class="card-kicker">// Peer-Reviewed &amp; Preprints</div>
+            <h2 class="section-title">Publications</h2>
+          </div>
+          <div class="pill-group" role="tablist" aria-label="Filter publications by topic">
+            <button class="pill-btn active" type="button" data-pub-filter="all">All (5)</button>
+            <button class="pill-btn" type="button" data-pub-filter="graph">Graph Generation</button>
+            <button class="pill-btn" type="button" data-pub-filter="vision">Vision &amp; VQ</button>
+            <button class="pill-btn" type="button" data-pub-filter="bio">Medical AI &amp; Bio</button>
+          </div>
+        </div>
+
+        <div class="pub-list">
+          <article class="pub-item" data-tags="graph">
+            <img src="images/pubs/pub-graph.jpg" alt="Latent Graph Generation illustration" class="pub-thumb" />
+            <div class="pub-body">
+              <div class="pub-top">
+                <span class="venue-badge featured">International Conference on Learning Representations (ICLR 2027)</span>
+                <span class="mono" style="font-size: 0.74rem; color: var(--text-muted);">First Author</span>
+              </div>
+              <h3 class="pub-title">Not All Latents Are Equal: Importance-weighted Latent Graph Generation</h3>
+              <p class="pub-authors"><span class="me">Biraaj Rout</span>, Jay Revolinsky, Han Liu, and Harry Shomer</p>
+              <p class="pub-desc">
+                Identifies why latent graph generation models lag behind discrete counterparts and introduces <strong>Latent Importance Reweighting (LIR)</strong>, a parameter-free method using the decoder Jacobian to weight latent units by their structural reconstruction impact.
+              </p>
+              <div class="pub-actions">
+                <a href="https://arxiv.org/pdf/2611.08788" target="_blank" rel="noopener noreferrer" class="mini-btn">Paper ↗</a>
+                <button class="mini-btn" type="button" data-bib="iclr2027">BibTeX</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-item" data-tags="vision">
+            <img src="images/pubs/pub-vq.jpg" alt="Dual Codebook Vector Quantization illustration" class="pub-thumb" />
+            <div class="pub-body">
+              <div class="pub-top">
+                <span class="venue-badge">arXiv Preprint (arXiv:2503.10832, 2025)</span>
+                <span class="mono" style="font-size: 0.74rem; color: var(--text-muted);">Co-Author</span>
+              </div>
+              <h3 class="pub-title">Dual Codebook VQ: Enhanced Image Reconstruction with Reduced Codebook Size</h3>
+              <p class="pub-authors">Parisa BoodaghiMalidarreh, Jillur Rahman Saurav, <span class="me">Biraaj Rout</span> et al.</p>
+              <p class="pub-desc">
+                Partitions visual representations into complementary global-structure and local-texture codebooks, mitigating codebook collapse and improving FID reconstruction quality with a substantially smaller codebook footprint.
+              </p>
+              <div class="pub-actions">
+                <a href="https://arxiv.org/pdf/2503.10832" target="_blank" rel="noopener noreferrer" class="mini-btn">Paper ↗</a>
+                <button class="mini-btn" type="button" data-bib="dualvq2025">BibTeX</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-item" data-tags="bio">
+            <img src="images/pubs/pub-nuclei.jpg" alt="Drosophila embryogenesis active nuclei prediction illustration" class="pub-thumb" />
+            <div class="pub-body">
+              <div class="pub-top">
+                <span class="venue-badge">International Journal of Molecular Sciences (IJMS, 2025)</span>
+                <span class="mono" style="font-size: 0.74rem; color: var(--text-muted);">Vol. 26, No. 21: 10338</span>
+              </div>
+              <h3 class="pub-title">Machine Learning-Driven Prediction of Spatiotemporal Dynamics of Active Nuclei During Drosophila Embryogenesis</h3>
+              <p class="pub-authors">Malidarreh Parisa Boodaghi, Priyanshi Borad, <span class="me">Biraaj Rout</span> et al.</p>
+              <p class="pub-desc">
+                Develops an ML pipeline to classify active nuclei and forecast spatiotemporal <em>sogD</em> gene expression dynamics along the dorsal–ventral axis during nuclear cycle 14, enabling <em>in silico</em> enhancer mutagenesis analysis.
+              </p>
+              <div class="pub-actions">
+                <a href="https://www.mdpi.com/1422-0067/26/21/10338" target="_blank" rel="noopener noreferrer" class="mini-btn">Paper ↗</a>
+                <button class="mini-btn" type="button" data-bib="ijms2025">BibTeX</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-item" data-tags="bio">
+            <img src="images/pubs/pub-bursting.jpg" alt="Enhancer transcriptional bursting illustration" class="pub-thumb" />
+            <div class="pub-body">
+              <div class="pub-top">
+                <span class="venue-badge featured">Cells (MDPI, 2024)</span>
+                <span class="mono" style="font-size: 0.74rem; color: var(--text-muted);">Co-First Author · Vol. 13, No. 21: 1759</span>
+              </div>
+              <h3 class="pub-title">Su(H) Modulates Enhancer Transcriptional Bursting in Prelude to Gastrulation</h3>
+              <p class="pub-authors">Fenelon, Kelli D., Priyanshi Borad, <span class="me">Biraaj Rout* (co-first)</span> et al.</p>
+              <p class="pub-desc">
+                Investigates how Suppressor of Hairless [Su(H)] occupancy regulates transcriptional bursting and region-specific enhancer activity in <em>Drosophila</em> embryos prior to gastrulation, revealing distinct dorsal vs. ventral regulatory effects.
+              </p>
+              <div class="pub-actions">
+                <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11545809/" target="_blank" rel="noopener noreferrer" class="mini-btn">Paper ↗</a>
+                <button class="mini-btn" type="button" data-bib="cells2024">BibTeX</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-item" data-tags="bio,vision">
+            <img src="images/pubs/pub-tissue.jpg" alt="AI tissue imaging for cancer pathology illustration" class="pub-thumb" />
+            <div class="pub-body">
+              <div class="pub-top">
+                <span class="venue-badge">F1000Research (2023)</span>
+                <span class="mono" style="font-size: 0.74rem; color: var(--text-muted);">12:1436</span>
+              </div>
+              <h3 class="pub-title">The state of applying artificial intelligence to tissue imaging for cancer research and early detection</h3>
+              <p class="pub-authors">Robben M, Hajighasemi A, Nasr MS, <span class="me">Biraaj R</span> et al.</p>
+              <p class="pub-desc">
+                Reviews how machine learning transforms cancer histopathology across five core tasks—classification, segmentation, regression, generation, and compression—while examining generalizability, interpretability, and clinical workflow bottlenecks.
+              </p>
+              <div class="pub-actions">
+                <a href="https://f1000research.com/articles/12-1436" target="_blank" rel="noopener noreferrer" class="mini-btn">Paper ↗</a>
+                <button class="mini-btn" type="button" data-bib="f10002023">BibTeX</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE & CREDENTIALS (ALL VISIBLE SUB-CARDS) -->
+      <section class="bento-card span-12" id="experience">
+        <div class="section-head">
+          <div>
+            <div class="card-kicker">// Background</div>
+            <h2 class="section-title">Experience &amp; Credentials</h2>
+          </div>
+        </div>
+
+        <div class="exp-subgrid">
+          <!-- Research Sub-Card -->
+          <div class="exp-group-card">
+            <div class="exp-group-title">// Research Experience</div>
+
+            <div class="timeline-item">
+              <div class="timeline-head">
+                <div>
+                  <div class="timeline-role">Ph.D. Researcher</div>
+                  <div class="timeline-org">The University of Texas at Arlington</div>
+                </div>
+                <span class="timeline-date">Aug 2024 – Present</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Building Graph Foundational Models for molecular and synthetic graph generation.</li>
+                <li>Advancing latent graph generation via noise perturbation prior to latent conversion to preserve discrete graph structure.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-head">
+                <div>
+                  <div class="timeline-role">Graduate Research Assistant (Previous Advisor: Dr. Jacob Luber)</div>
+                  <div class="timeline-org">The University of Texas at Arlington</div>
+                </div>
+                <span class="timeline-date">May 2023 – Aug 2025</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Generated H&amp;E to IHC virtual staining using GAN and Diffusion models.</li>
+                <li>Predicted full protein sequences from extremely limited context and improved reasoning accuracy in state-of-the-art LLMs.</li>
+                <li>Built deep-learning cell segmentation pipelines on CODEX spatial proteomics data and XGBoost models for Sog-D Drosophila embryogenesis dynamics.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Industry Sub-Card -->
+          <div class="exp-group-card">
+            <div class="exp-group-title">// Industry Experience</div>
+
+            <div class="timeline-item">
+              <div class="timeline-head">
+                <div>
+                  <div class="timeline-role">Software Engineer</div>
+                  <div class="timeline-org">Muvi Entertainment Pvt. Ltd. · Bhubaneswar</div>
+                </div>
+                <span class="timeline-date">May 2020 – Jul 2022</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Built automated AWS EC2 Nginx RTMP live-streaming server provisioning (DVR, HLS, RTSP, DASH) and cut launch time by 50%.</li>
+                <li>Developed Vue.js streaming frontend, WebRTC mesh video conferencing (10 concurrent users), and Deep Learning stream analytics in Elasticsearch/Kibana.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-head">
+                <div>
+                  <div class="timeline-role">Associate Software Engineer</div>
+                  <div class="timeline-org">Deepcompute Software Pvt. Ltd. · Bangalore</div>
+                </div>
+                <span class="timeline-date">Aug 2018 – Aug 2019</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Built end-to-end ML entity extraction &amp; phrase generation pipelines for clinical trials using Apache Airflow and Django, reducing manual crawling by ~80%.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-head">
+                <div>
+                  <div class="timeline-role">Software Engineering Intern</div>
+                  <div class="timeline-org">Libre Wireless Technologies · Bangalore</div>
+                </div>
+                <span class="timeline-date">Jan 2018 – May 2018</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Integrated Amazon Alexa C++ SDK into embedded soundbars and smart lights.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Education Sub-Card -->
+          <div class="exp-group-card">
+            <div class="exp-group-title">// Education</div>
+
+            <div class="timeline-item">
+              <div class="timeline-head">
+                <div>
+                  <div class="timeline-role">Ph.D. in Computer Science (GPA: 3.86/4.0)</div>
+                  <div class="timeline-org">The University of Texas at Arlington</div>
+                </div>
+                <span class="timeline-date">Aug 2024 – Present</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Focus: Graph Generation, AI &amp; Bioinformatics · Advisor: Dr. Ashraf Aboulnaga · Co-Advisor: Dr. Harry Shomer.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-head">
+                <div>
+                  <div class="timeline-role">M.S. in Computer Science (GPA: 3.86/4.0)</div>
+                  <div class="timeline-org">The University of Texas at Arlington</div>
+                </div>
+                <span class="timeline-date">Aug 2022 – May 2024</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Thesis Focus: AI &amp; Bioinformatics · Previous Advisor: Dr. Jacob Luber.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Awards Sub-Card -->
+          <div class="exp-group-card">
+            <div class="exp-group-title">// Awards &amp; Honors</div>
+
+            <div class="timeline-item">
+              <div class="timeline-head">
+                <div>
+                  <div class="timeline-role">Nooyi Gift Scholarship</div>
+                  <div class="timeline-org">Raj and Indra Nooyi · The University of Texas at Arlington</div>
+                </div>
+                <span class="timeline-date">Fall 2023 &amp; Spring 2024</span>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-head">
+                <div>
+                  <div class="timeline-role">Muvi Power Performer</div>
+                  <div class="timeline-org">Muvi Entertainment Pvt. Ltd.</div>
+                </div>
+                <span class="timeline-date">Aug 2021 &amp; Jun 2022</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Recognized for reducing live streaming server launch time by 50% and completing Vue.js integration for Muvi Live.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-head">
+                <div>
+                  <div class="timeline-role">C-Debugging — First Place</div>
+                  <div class="timeline-org">ELECTROTECH-2K16 · Dr. Ambedkar Institute of Technology</div>
+                </div>
+                <span class="timeline-date">2016</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TECHNICAL STACK BENTO -->
+      <section class="bento-card span-12" id="skills">
+        <div class="section-head">
+          <div>
+            <div class="card-kicker">// Capabilities</div>
+            <h2 class="section-title">Technical Stack</h2>
+          </div>
+        </div>
+
+        <div class="pill-group" style="margin-bottom: 14px;">
+          <button class="pill-btn active" type="button" data-skill-filter="all">All</button>
+          <button class="pill-btn" type="button" data-skill-filter="ml">AI &amp; ML</button>
+          <button class="pill-btn" type="button" data-skill-filter="lang">Languages</button>
+          <button class="pill-btn" type="button" data-skill-filter="infra">Cloud &amp; Tools</button>
+        </div>
+
+        <div class="skill-tags">
+          <span class="skill-tag" data-cat="ml">PyTorch Geometric</span>
+          <span class="skill-tag" data-cat="ml">PyTorch</span>
+          <span class="skill-tag" data-cat="ml">Diffusion Models</span>
+          <span class="skill-tag" data-cat="ml">Flow Matching</span>
+          <span class="skill-tag" data-cat="ml">Transformers</span>
+          <span class="skill-tag" data-cat="ml">In-Context Learning</span>
+          <span class="skill-tag" data-cat="ml">Agentic AI</span>
+          <span class="skill-tag" data-cat="ml">LoRA</span>
+          <span class="skill-tag" data-cat="ml">VLM</span>
+          <span class="skill-tag" data-cat="ml">Reinforcement Learning</span>
+          <span class="skill-tag" data-cat="ml">TensorFlow</span>
+          <span class="skill-tag" data-cat="ml">OpenCV</span>
+          <span class="skill-tag" data-cat="ml">Hugging Face</span>
+          <span class="skill-tag" data-cat="lang">Python</span>
+          <span class="skill-tag" data-cat="lang">C / C++</span>
+          <span class="skill-tag" data-cat="lang">CUDA</span>
+          <span class="skill-tag" data-cat="lang">C#</span>
+          <span class="skill-tag" data-cat="lang">Java</span>
+          <span class="skill-tag" data-cat="lang">JavaScript</span>
+          <span class="skill-tag" data-cat="lang">Shell Script</span>
+          <span class="skill-tag" data-cat="infra">AWS EC2 / Lambda</span>
+          <span class="skill-tag" data-cat="infra">GCP</span>
+          <span class="skill-tag" data-cat="infra">Kubernetes</span>
+          <span class="skill-tag" data-cat="infra">Docker</span>
+          <span class="skill-tag" data-cat="infra">Apache Airflow</span>
+          <span class="skill-tag" data-cat="infra">Elasticsearch / Kibana</span>
+          <span class="skill-tag" data-cat="infra">MySQL / MongoDB / Redis</span>
+          <span class="skill-tag" data-cat="infra">Django / Flask / Vue.js</span>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           STAGED SECTION: POSTS, NEWS & THOUGHTS
+           Hidden by default (`hidden` + SHOW_THOUGHTS_SECTION = false in lab.js).
+           To publish: set SHOW_THOUGHTS_SECTION = true in assets/js/lab.js
+           (or preview anytime with ?preview=thoughts in the URL / Ctrl+K).
+           ===================================================================== -->
+      <section class="bento-card span-12" id="thoughts-section" hidden>
+        <div class="thoughts-banner">
+          <span>STAGED PREVIEW · Visible only when SHOW_THOUGHTS_SECTION = true or ?preview=thoughts</span>
+          <span class="mono">Posts / News / Thoughts</span>
+        </div>
+
+        <div class="section-head">
+          <div>
+            <div class="card-kicker">// Lab Log</div>
+            <h2 class="section-title">Posts, News &amp; Thoughts</h2>
+          </div>
+          <span class="mono" style="font-size: 0.76rem; color: var(--text-muted);">Ready for updates</span>
+        </div>
+
+        <div class="thoughts-grid">
+          <article class="thought-card">
+            <div class="thought-meta">
+              <span class="thought-type">NEWS</span>
+              <span>2026</span>
+            </div>
+            <h3 style="font-size: 0.96rem;">Paper Accepted / Upcoming</h3>
+            <p style="font-size: 0.84rem; color: var(--text-secondary);">Share conference announcements, code releases, or milestone updates here.</p>
+          </article>
+
+          <article class="thought-card">
+            <div class="thought-meta">
+              <span class="thought-type">NOTE</span>
+              <span>Graph Diffusion</span>
+            </div>
+            <h3 style="font-size: 0.96rem;">Why Latent Importance Matters for Discrete Graphs</h3>
+            <p style="font-size: 0.84rem; color: var(--text-secondary);">Draft space for intuition, ablation takeaways, and visual diagrams.</p>
+          </article>
+
+          <article class="thought-card">
+            <div class="thought-meta">
+              <span class="thought-type">THOUGHT</span>
+              <span>Agents &amp; BioAI</span>
+            </div>
+            <h3 style="font-size: 0.96rem;">Short Research Reflections</h3>
+            <p style="font-size: 0.84rem; color: var(--text-secondary);">Quick ideas on LLM reasoning, spatial proteomics, and foundation models.</p>
+          </article>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="lab-footer">
+      <div>
+        <span class="mono">biraaj.ca@gmail.com</span> · Arlington, TX
+      </div>
+      <div>
+        © 2026 Biraaj Rout
+      </div>
+    </footer>
+  </main>
+
+  <!-- Command Palette Modal -->
+  <div id="cmd-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="cmd-title">
+    <div class="modal-box">
+      <div class="modal-head">
+        <span id="cmd-title" class="mono" style="font-size: 0.8rem; color: var(--accent-cyan);">// Command Palette</span>
+        <button type="button" class="mini-btn" data-close-modal>Esc</button>
+      </div>
+      <div class="modal-body">
+        <input id="cmd-input" class="cmd-input" type="text" placeholder="Type a command or section..." autocomplete="off" />
+        <div class="cmd-list">
+          <button class="cmd-item" type="button" data-cmd-action="#research">
+            <span>Jump to Current Research</span>
+            <span class="kbd">#research</span>
+          </button>
+          <button class="cmd-item" type="button" data-cmd-action="#news">
+            <span>Jump to Latest News</span>
+            <span class="kbd">#news</span>
+          </button>
+          <button class="cmd-item" type="button" data-cmd-action="#knowledge-graph">
+            <span>Explore My Latent Space</span>
+            <span class="kbd">#knowledge-graph</span>
+          </button>
+          <button class="cmd-item" type="button" data-cmd-action="#publications">
+            <span>Jump to Publications</span>
+            <span class="kbd">#publications</span>
+          </button>
+          <button class="cmd-item" type="button" data-cmd-action="#experience">
+            <span>Jump to Experience &amp; Education</span>
+            <span class="kbd">#experience</span>
+          </button>
+          <button class="cmd-item" type="button" data-cmd-action="#skills">
+            <span>Jump to Technical Stack</span>
+            <span class="kbd">#skills</span>
+          </button>
+          <button class="cmd-item" type="button" data-cmd-action="resume">
+            <span>Open Resume Page</span>
+            <span class="kbd">resume.html</span>
+          </button>
+          <button class="cmd-item" type="button" data-cmd-action="copy-email">
+            <span>Copy Email (biraaj.ca@gmail.com)</span>
+            <span class="kbd">Copy</span>
+          </button>
+          <button class="cmd-item" type="button" data-cmd-action="toggle-thoughts">
+            <span>Preview Staged Posts, News &amp; Thoughts</span>
+            <span class="kbd">Toggle</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BibTeX Modal -->
+  <div id="bib-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="bib-title">
+    <div class="modal-box">
+      <div class="modal-head">
+        <span id="bib-title" class="mono" style="font-size: 0.8rem; color: var(--accent-cyan);">// BibTeX Citation</span>
+        <div style="display: flex; gap: 8px;">
+          <button id="bib-copy-btn" type="button" class="mini-btn">Copy</button>
+          <button type="button" class="mini-btn" data-close-modal>Close</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <pre id="bib-content" class="bibtex-pre"></pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Research Assistant Chatbot -->
+  <button id="lab-chat-fab" class="lab-chat-fab" type="button" aria-label="Open Research Assistant">
+    <span>Ask About My Work</span>
+  </button>
+
+  <section id="lab-chat-panel" class="lab-chat-panel" aria-label="Research Assistant Chat">
+    <div class="lab-chat-head">
+      <div style="display: flex; align-items: center; gap: 8px;">
+        <span class="nav-dot" aria-hidden="true"></span>
+        <span class="mono" style="font-size: 0.78rem; color: var(--text-primary);">Biraaj Assistant</span>
+      </div>
+      <button id="lab-chat-close" type="button" class="mini-btn" aria-label="Close chat">✕</button>
+    </div>
+
+    <div id="lab-chat-messages" class="lab-chat-messages">
+      <div class="chat-msg bot">
+        Hi! Ask me anything about Biraaj’s <strong>ICLR 2027 paper</strong>, <strong>Graph Foundational Models</strong>, <strong>Medical AI &amp; Bio</strong> projects, <strong>LLMs/Agents</strong>, or <strong>industry experience</strong>.
+      </div>
+    </div>
+
+    <div class="lab-chat-prompts">
+      <button type="button" class="chat-chip" data-chat-q="Who is Biraaj Rout?">Profile</button>
+      <button type="button" class="chat-chip" data-chat-q="Tell me about the ICLR 2027 paper">ICLR 2027</button>
+      <button type="button" class="chat-chip" data-chat-q="What is your current PhD research?">Ph.D. Research</button>
+      <button type="button" class="chat-chip" data-chat-q="Tell me about your Medical AI and Bio projects">Medical AI &amp; Bio</button>
+      <button type="button" class="chat-chip" data-chat-q="What is your industry experience?">Industry</button>
+    </div>
+
+    <form id="lab-chat-form" class="lab-chat-form">
+      <input id="lab-chat-input" class="lab-chat-input" type="text" placeholder="Ask about a project or paper..." autocomplete="off" />
+      <button type="submit" class="btn btn-primary" style="padding: 7px 12px; font-size: 0.78rem;">Send</button>
+    </form>
+  </section>
+
+  <!-- Toast -->
+  <div id="lab-toast" class="lab-toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/lab.js"></script>
+</body>
 </html>
