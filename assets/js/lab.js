@@ -537,10 +537,13 @@
     let selectedId = 'pub-2027-iclr';
     let hoveredId = null;
     let hoveredLegendType = null;
-    // Start centered on the full 2018-2027 research & career manifold
-    let panX = 105;
+    // Start centered on the full 2018-2027 research & career manifold (responsive on mobile)
+    const initWidth = kgCanvas.getBoundingClientRect().width || 800;
+    const baseFitZoom = initWidth < 600 ? Math.max(0.44, Math.min(0.86, initWidth / 820)) : 0.86;
+    const basePanX = Math.round(105 * (baseFitZoom / 0.86));
+    let panX = basePanX;
     let panY = 0;
-    let zoom = 0.86;
+    let zoom = baseFitZoom;
     let targetPanX = panX;
     let targetPanY = panY;
     let targetZoom = zoom;
@@ -632,8 +635,10 @@
           targetPanY = -pubMatch.y * targetZoom;
         }
       } else {
-        targetZoom = 0.78;
-        targetPanX = 105;
+        const w = kgCanvas.getBoundingClientRect().width || 800;
+        const fitZoom = w < 600 ? Math.max(0.44, Math.min(0.86, w / 820)) : 0.78;
+        targetZoom = fitZoom;
+        targetPanX = Math.round(105 * (fitZoom / 0.86));
         targetPanY = 0;
         selectNode(selectedId);
       }
@@ -766,8 +771,100 @@
     kgCanvas.addEventListener('wheel', (e) => {
       e.preventDefault();
       const delta = e.deltaY > 0 ? -0.08 : 0.08;
-      targetZoom = Math.min(1.9, Math.max(0.5, targetZoom + delta));
+      targetZoom = Math.min(1.9, Math.max(0.4, targetZoom + delta));
     }, { passive: false });
+
+    // Mobile Touch Support (allows vertical page scroll while supporting tap, node drag, horizontal pan & pinch zoom)
+    let touchMode = null; // 'node' | 'pan-h' | 'pinch' | null
+    let lastTouchDist = 0;
+    let lastTouchMid = null;
+    let touchStartPos = null;
+
+    kgCanvas.addEventListener('touchstart', (e) => {
+      const rect = kgCanvas.getBoundingClientRect();
+      if (e.touches.length === 2) {
+        touchMode = 'pinch';
+        draggingNode = null;
+        const t0 = e.touches[0];
+        const t1 = e.touches[1];
+        lastTouchDist = Math.hypot(t1.clientX - t0.clientX, t1.clientY - t0.clientY);
+        lastTouchMid = { x: (t0.clientX + t1.clientX) / 2, y: (t0.clientY + t1.clientY) / 2 };
+      } else if (e.touches.length === 1) {
+        const t = e.touches[0];
+        touchStartPos = { x: t.clientX, y: t.clientY };
+        dragStart = { x: t.clientX, y: t.clientY };
+        movedDuringDrag = false;
+        const w = screenToWorld(t.clientX - rect.left, t.clientY - rect.top);
+        const hit = findNodeAt(w.x, w.y);
+        if (hit) {
+          draggingNode = hit;
+          touchMode = 'node';
+        } else {
+          touchMode = null;
+        }
+      }
+    }, { passive: true });
+
+    kgCanvas.addEventListener('touchmove', (e) => {
+      const rect = kgCanvas.getBoundingClientRect();
+      if (e.touches.length === 2 && touchMode === 'pinch') {
+        e.preventDefault();
+        const t0 = e.touches[0];
+        const t1 = e.touches[1];
+        const dist = Math.hypot(t1.clientX - t0.clientX, t1.clientY - t0.clientY);
+        const mid = { x: (t0.clientX + t1.clientX) / 2, y: (t0.clientY + t1.clientY) / 2 };
+        if (lastTouchDist > 0) {
+          const scaleDelta = (dist - lastTouchDist) * 0.004;
+          zoom = Math.min(1.9, Math.max(0.4, zoom + scaleDelta));
+          targetZoom = zoom;
+        }
+        if (lastTouchMid) {
+          panX += mid.x - lastTouchMid.x;
+          panY += mid.y - lastTouchMid.y;
+          targetPanX = panX;
+          targetPanY = panY;
+        }
+        lastTouchDist = dist;
+        lastTouchMid = mid;
+      } else if (e.touches.length === 1) {
+        const t = e.touches[0];
+        if (touchMode === 'node' && draggingNode) {
+          e.preventDefault();
+          if (Math.hypot(t.clientX - touchStartPos.x, t.clientY - touchStartPos.y) > 4) {
+            movedDuringDrag = true;
+          }
+          const w = screenToWorld(t.clientX - rect.left, t.clientY - rect.top);
+          draggingNode.x = w.x;
+          draggingNode.y = w.y;
+          draggingNode.vx = 0;
+          draggingNode.vy = 0;
+        } else if (touchStartPos) {
+          const dx = t.clientX - touchStartPos.x;
+          const dy = t.clientY - touchStartPos.y;
+          // Only hijack gesture for horizontal pan; vertical swipe scrolls page smoothly
+          if (!touchMode && Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+            touchMode = 'pan-h';
+          }
+          if (touchMode === 'pan-h') {
+            e.preventDefault();
+            panX += t.clientX - dragStart.x;
+            targetPanX = panX;
+            dragStart = { x: t.clientX, y: t.clientY };
+          }
+        }
+      }
+    }, { passive: false });
+
+    kgCanvas.addEventListener('touchend', () => {
+      if (touchMode === 'node' && draggingNode && !movedDuringDrag) {
+        selectNode(draggingNode.id);
+      }
+      draggingNode = null;
+      touchMode = null;
+      touchStartPos = null;
+      lastTouchDist = 0;
+      lastTouchMid = null;
+    });
 
     function stepPhysics() {
       const nodes = Array.from(nodeMap.values());

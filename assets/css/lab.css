@@ -1007,6 +1007,7 @@ button {
   min-height: 0;
   display: block;
   cursor: grab;
+  touch-action: pan-y;
 }
 
 #kg-canvas.dragging {
