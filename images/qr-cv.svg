@@ -8,7 +8,6 @@
     <rect x="7" y="3" width="1" height="1"/>
     <rect x="8" y="3" width="1" height="1"/>
     <rect x="9" y="3" width="1" height="1"/>
-    <rect x="11" y="3" width="1" height="1"/>
     <rect x="12" y="3" width="1" height="1"/>
     <rect x="13" y="3" width="1" height="1"/>
     <rect x="15" y="3" width="1" height="1"/>
@@ -153,6 +152,7 @@
     <rect x="37" y="9" width="1" height="1"/>
     <rect x="38" y="9" width="1" height="1"/>
     <rect x="39" y="9" width="1" height="1"/>
+    <rect x="11" y="10" width="1" height="1"/>
     <rect x="13" y="10" width="1" height="1"/>
     <rect x="17" y="10" width="1" height="1"/>
     <rect x="18" y="10" width="1" height="1"/>
@@ -162,12 +162,12 @@
     <rect x="26" y="10" width="1" height="1"/>
     <rect x="29" y="10" width="1" height="1"/>
     <rect x="31" y="10" width="1" height="1"/>
+    <rect x="3" y="11" width="1" height="1"/>
     <rect x="5" y="11" width="1" height="1"/>
     <rect x="6" y="11" width="1" height="1"/>
     <rect x="7" y="11" width="1" height="1"/>
     <rect x="8" y="11" width="1" height="1"/>
     <rect x="9" y="11" width="1" height="1"/>
-    <rect x="10" y="11" width="1" height="1"/>
     <rect x="12" y="11" width="1" height="1"/>
     <rect x="14" y="11" width="1" height="1"/>
     <rect x="17" y="11" width="1" height="1"/>
@@ -175,11 +175,11 @@
     <rect x="22" y="11" width="1" height="1"/>
     <rect x="26" y="11" width="1" height="1"/>
     <rect x="29" y="11" width="1" height="1"/>
+    <rect x="33" y="11" width="1" height="1"/>
     <rect x="34" y="11" width="1" height="1"/>
     <rect x="35" y="11" width="1" height="1"/>
     <rect x="36" y="11" width="1" height="1"/>
     <rect x="37" y="11" width="1" height="1"/>
-    <rect x="39" y="11" width="1" height="1"/>
     <rect x="4" y="12" width="1" height="1"/>
     <rect x="6" y="12" width="1" height="1"/>
     <rect x="7" y="12" width="1" height="1"/>
@@ -578,7 +578,6 @@
     <rect x="7" y="33" width="1" height="1"/>
     <rect x="8" y="33" width="1" height="1"/>
     <rect x="9" y="33" width="1" height="1"/>
-    <rect x="11" y="33" width="1" height="1"/>
     <rect x="16" y="33" width="1" height="1"/>
     <rect x="17" y="33" width="1" height="1"/>
     <rect x="18" y="33" width="1" height="1"/>
@@ -689,6 +688,7 @@
     <rect x="7" y="39" width="1" height="1"/>
     <rect x="8" y="39" width="1" height="1"/>
     <rect x="9" y="39" width="1" height="1"/>
+    <rect x="11" y="39" width="1" height="1"/>
     <rect x="13" y="39" width="1" height="1"/>
     <rect x="15" y="39" width="1" height="1"/>
     <rect x="17" y="39" width="1" height="1"/>
