@@ -3,7 +3,7 @@
 Static dark-mode Bento-Grid portfolio built from scratch for GitHub Pages (`biraaj.github.io/portfolio`).
 
 ## Features
-- **Hero & Current Research:** Ph.D. Researcher profile at UT Arlington (Graph Foundational Models, Latent Graph Generation, Medical AI, LLMs, and AI Agents) with 1-click email copy and direct links to Resume, GitHub, LinkedIn, and Google Scholar.
+- **Hero & Current Research:** Ph.D. Candidate profile at UT Arlington (Graph Foundational Models, Latent Graph Generation, Medical AI, LLMs, and AI Agents) with 1-click email copy and direct links to Resume, GitHub, LinkedIn, and Google Scholar.
 - **News (`#news`):** Highlights recent updates, including the ICLR 2027 paper acceptance (12/17/2026).
 - **Explore My Latent Space (`#knowledge-graph`):** Interactive HTML5 Canvas graph connecting research expertise, publications, degrees, and industry roles across 2018–2027 with pan/zoom, legend hover-highlighting, timeline playback, and 1-hop node inspection.
 - **Publications (`#publications`):** Topic-filterable paper list with conceptual thumbnails, summaries, direct paper links, and a BibTeX copy modal.
@@ -20,5 +20,5 @@ Static dark-mode Bento-Grid portfolio built from scratch for GitHub Pages (`bira
 - `images/` — Profile photo (`profile.jpeg`) and publication thumbnails (`pubs/`)
 
 ## Contributors
-- **Biraaj Rout** — Owner & Ph.D. Researcher
+- **Biraaj Rout** — Owner & Ph.D. Candidate
 - **Gemini** — AI Collaborator (UI/UX architecture, interactive Knowledge Graph, and Biraaj Assistant)

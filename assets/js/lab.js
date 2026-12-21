@@ -1167,7 +1167,7 @@
     {
       entities: ['profile', 'bio', 'introduction', 'location', 'arlington', 'resume', 'cv', 'contact', 'email'],
       keywords: ['gpa', 'masters', 'ms', 'uta', 'github', 'linkedin', 'scholar'],
-      reply: `<strong>Biraaj Rout</strong> is a Ph.D. Researcher in CS at <strong>UT Arlington</strong> (Arlington, TX; 3.86/4.0 GPA), advised by <strong>Dr. Ashraf Aboulnaga</strong> &amp; co-advised by <strong>Dr. Harry Shomer</strong>. Email: <strong>biraaj.ca@gmail.com</strong> · <a href="resume.html">View Resume ↗</a>`
+      reply: `<strong>Biraaj Rout</strong> is a Ph.D. Candidate in CS at <strong>UT Arlington</strong> (Arlington, TX; 3.86/4.0 GPA), advised by <strong>Dr. Ashraf Aboulnaga</strong> &amp; co-advised by <strong>Dr. Harry Shomer</strong>. Email: <strong>biraaj.ca@gmail.com</strong> · <a href="resume.html">View Resume ↗</a>`
     }
   ];
 
