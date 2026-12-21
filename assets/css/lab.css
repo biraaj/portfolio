@@ -1167,6 +1167,7 @@ button {
   }
   .kg-canvas-wrap {
     height: auto;
+    overflow: visible;
   }
   #kg-canvas {
     height: 320px;
