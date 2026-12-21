@@ -193,6 +193,7 @@ button {
 /* Bento Card + Spotlight */
 .bento-card {
   position: relative;
+  min-width: 0;
   scroll-margin-top: 92px;
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
@@ -959,6 +960,7 @@ button {
   flex-wrap: wrap;
   align-items: center;
   gap: 6px;
+  max-width: 100%;
 }
 
 .kg-play-btn {
@@ -983,13 +985,15 @@ button {
 
 .kg-workspace {
   display: grid;
-  grid-template-columns: 1fr 310px;
+  grid-template-columns: minmax(0, 1fr) 310px;
   gap: 14px;
   align-items: stretch;
+  min-width: 0;
 }
 
 .kg-canvas-wrap {
   position: relative;
+  min-width: 0;
   height: 470px;
   display: flex;
   flex-direction: column;
@@ -1065,6 +1069,7 @@ button {
 }
 
 .kg-inspector {
+  min-width: 0;
   padding: 16px;
   border-radius: var(--radius-md);
   background: rgba(255, 255, 255, 0.025);
@@ -1158,10 +1163,15 @@ button {
 
 @media (max-width: 960px) {
   .kg-workspace {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .kg-canvas-wrap {
-    height: 380px;
+    height: auto;
+  }
+  #kg-canvas {
+    height: 320px;
+    min-height: 320px;
+    flex: none;
   }
 }
 
@@ -1391,6 +1401,12 @@ button {
 }
 
 @media (max-width: 680px) {
+  .lab-shell {
+    padding: 0 12px 84px;
+  }
+  .bento-card {
+    padding: 16px;
+  }
   .nav-links {
     display: none;
   }
@@ -1399,5 +1415,24 @@ button {
   }
   .project-subgrid {
     grid-template-columns: 1fr;
+  }
+  .kg-year-bar {
+    gap: 5px;
+  }
+  .kg-year-bar .pill-btn,
+  .kg-play-btn {
+    padding: 4px 9px;
+    font-size: 0.72rem;
+  }
+  .kg-canvas-footer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+  .kg-legend {
+    gap: 6px;
+  }
+  .kg-zoom-controls {
+    justify-content: flex-end;
   }
 }
