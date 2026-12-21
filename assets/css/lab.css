@@ -1435,4 +1435,14 @@ button {
   .kg-zoom-controls {
     justify-content: flex-end;
   }
+  .lab-chat-fab {
+    right: 14px;
+    bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+    padding: 8px 13px;
+    font-size: 0.78rem;
+  }
+  .lab-chat-panel {
+    right: 14px;
+    bottom: calc(62px + env(safe-area-inset-bottom, 0px));
+  }
 }

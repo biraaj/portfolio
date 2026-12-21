@@ -539,8 +539,8 @@
     let hoveredLegendType = null;
     // Start centered on the full 2018-2027 research & career manifold (responsive on mobile)
     const initWidth = kgCanvas.getBoundingClientRect().width || 800;
-    const baseFitZoom = initWidth < 600 ? Math.max(0.44, Math.min(0.86, initWidth / 820)) : 0.86;
-    const basePanX = Math.round(105 * (baseFitZoom / 0.86));
+    const baseFitZoom = initWidth < 600 ? Math.max(0.34, Math.min(0.86, (initWidth - 32) / 860)) : 0.86;
+    const basePanX = Math.round(122 * baseFitZoom);
     let panX = basePanX;
     let panY = 0;
     let zoom = baseFitZoom;
@@ -636,9 +636,9 @@
         }
       } else {
         const w = kgCanvas.getBoundingClientRect().width || 800;
-        const fitZoom = w < 600 ? Math.max(0.44, Math.min(0.86, w / 820)) : 0.78;
+        const fitZoom = w < 600 ? Math.max(0.34, Math.min(0.86, (w - 32) / 860)) : 0.78;
         targetZoom = fitZoom;
-        targetPanX = Math.round(105 * (fitZoom / 0.86));
+        targetPanX = Math.round(122 * fitZoom);
         targetPanY = 0;
         selectNode(selectedId);
       }
