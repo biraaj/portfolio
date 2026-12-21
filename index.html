@@ -529,6 +529,46 @@
         </div>
       </section>
 
+      <!-- QUICK SCAN QR CODES -->
+      <section class="bento-card span-12" id="quick-scan">
+        <div class="section-head">
+          <div>
+            <div class="card-kicker">// Mobile &amp; Direct Access</div>
+            <h2 class="section-title">Scan on Mobile</h2>
+          </div>
+          <span class="mono" style="font-size: 0.75rem; color: var(--text-muted);">Point any phone camera to open</span>
+        </div>
+
+        <div class="qr-grid">
+          <div class="qr-card">
+            <div class="qr-frame">
+              <img src="images/qr-website.svg" alt="QR Code for Biraaj Rout Portfolio Website" class="qr-img" />
+            </div>
+            <div class="qr-info">
+              <h3>Open Portfolio Website</h3>
+              <p>Opens <code>biraaj.github.io/portfolio/</code> directly on your mobile browser.</p>
+              <div class="pub-actions" style="margin-top: 10px;">
+                <a href="images/qr-website.svg" download="biraaj-portfolio-qr.svg" class="mini-btn">Download QR</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="qr-card">
+            <div class="qr-frame">
+              <img src="images/qr-cv.svg" alt="QR Code for Biraaj Rout Ph.D. Resume PDF" class="qr-img" />
+            </div>
+            <div class="qr-info">
+              <h3>Open CV / Resume PDF</h3>
+              <p>Opens <code>Biraaj_Rout_PhD_Resume_2026.pdf</code> directly on your phone.</p>
+              <div class="pub-actions" style="margin-top: 10px;">
+                <a href="uploads/Biraaj_Rout_PhD_Resume_2026.pdf" target="_blank" rel="noopener noreferrer" class="mini-btn">Open PDF ↗</a>
+                <a href="images/qr-cv.svg" download="biraaj-cv-qr.svg" class="mini-btn">Download QR</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- =====================================================================
            STAGED SECTION: POSTS, NEWS & THOUGHTS
            Hidden by default (`hidden` + SHOW_THOUGHTS_SECTION = false in lab.js).
@@ -625,6 +665,10 @@
           <button class="cmd-item" type="button" data-cmd-action="#skills">
             <span>Jump to Technical Stack</span>
             <span class="kbd">#skills</span>
+          </button>
+          <button class="cmd-item" type="button" data-cmd-action="#quick-scan">
+            <span>Scan QR Codes (Site &amp; CV)</span>
+            <span class="kbd">#quick-scan</span>
           </button>
           <button class="cmd-item" type="button" data-cmd-action="resume">
             <span>Open Resume Page</span>
